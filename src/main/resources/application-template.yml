@@ -1,0 +1,4 @@
+## 配置文件 - 演示用，已做脱敏
+spring:
+  application:
+    name: yu-ai-code-mother-backend
